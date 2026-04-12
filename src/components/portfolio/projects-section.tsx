@@ -39,7 +39,7 @@ export function ProjectsSection() {
 
         <Reveal className="mt-8" delay={0.08}>
           <div className="mx-auto flex max-w-190.25 flex-wrap items-center justify-center gap-3">
-            {projectFilters.map((filter, index) => (
+            {projectFilters.map((filter) => (
               <motion.button
                 key={filter}
                 className={cn(

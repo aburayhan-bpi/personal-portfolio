@@ -4,12 +4,12 @@ import { services } from "@/components/portfolio/data";
 import { Reveal, Stagger, StaggerItem } from "@/components/portfolio/reveal";
 import { SectionHeading } from "@/components/portfolio/section-heading";
 import {
-  ArrowUpRight,
-  Figma,
-  LayoutTemplate,
-  Search,
-  SquareStack,
-  Wrench,
+    ArrowUpRight,
+    Figma,
+    LayoutTemplate,
+    Search,
+    SquareStack,
+    Wrench,
 } from "lucide-react";
 
 const iconMap = {

@@ -29,7 +29,7 @@ export function PortfolioPage() {
         transition={{ duration: 0.45 }}
       >
         <HeroSection />
-        <div className="mx-auto mt-4 max-w-360 px-5 sm:px-8 lg:-mt-0.5 lg:px-25">
+        <div className="mx-auto mt-4 max-w-360 px-5 sm:px-8 lg:mt-20 lg:px-25">
           <SectionNav />
         </div>
         <ServicesSection />

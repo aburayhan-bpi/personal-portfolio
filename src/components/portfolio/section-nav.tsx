@@ -48,7 +48,7 @@ export function SectionNav() {
     window.addEventListener("scroll", updateActiveSection, { passive: true });
 
     return () => window.removeEventListener("scroll", updateActiveSection);
-  }, []);
+  }, [isScrollingToSection]);
 
   const handleScrollTo = (href: string, label: string) => {
     setActiveSection(label);

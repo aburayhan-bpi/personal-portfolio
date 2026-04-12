@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 type SectionHeadingProps = {
   eyebrow: string;
@@ -27,11 +28,22 @@ export function SectionHeading({
     >
       <div
         className={cn(
-          "inline-flex rounded-full border border-[rgba(239,69,2,0.24)] bg-[rgba(239,69,2,0.06)] px-4 py-2 text-sm font-medium text-[#ff8a52]",
+          "relative inline-flex items-center justify-center px-4 py-3 text-[1.5rem] md:text-[2rem] font-bold tracking-wide text-white",
           centered && "mx-auto"
         )}
       >
-        {eyebrow}
+        <span className="relative z-10 text-sm">{eyebrow}</span>
+        <div className="pointer-events-none absolute inset-x-[-12%] inset-y-[-20%] z-0 h-[140%] w-[124%]">
+          <Image
+            src="/Vector.png"
+            alt=""
+            fill
+            className="object-fill"
+            priority
+            quality={100}
+            unoptimized
+          />
+        </div>
       </div>
       <h2 className="text-[clamp(2rem,4vw,3rem)] font-semibold tracking-[-0.05em] text-white">
         {title}

@@ -1,25 +1,24 @@
 "use client";
 
 import {
-  aboutCopy,
-  portfolioTheme,
-  socials,
-  stats,
+    aboutCopy,
+    portfolioTheme,
+    socials,
+    stats,
 } from "@/components/portfolio/data";
 import { Reveal, Stagger, StaggerItem } from "@/components/portfolio/reveal";
-import { SectionHeading } from "@/components/portfolio/section-heading";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Download, Mail } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  FaBehance,
-  FaDribbble,
-  FaFacebookF,
-  FaFigma,
-  FaInstagram,
-  FaLinkedinIn,
+    FaBehance,
+    FaDribbble,
+    FaFacebookF,
+    FaFigma,
+    FaInstagram,
+    FaLinkedinIn,
 } from "react-icons/fa";
 
 const iconMap = {
@@ -36,7 +35,8 @@ export function AboutSection() {
     <section id="about" className="scroll-mt-28 pt-18 lg:scroll-mt-32 lg:pt-50">
       <div className="mx-auto w-full max-w-360 px-5 sm:px-8 lg:px-25">
         <Reveal>
-          <SectionHeading eyebrow="About me" title="About Me" align="center" />
+          {/* <SectionHeading eyebrow="About me" title="About Me" align="center" /> */}
+          <p className="text-3xl font-bold text-center">About Me</p>
         </Reveal>
 
         <div className="mt-12 grid gap-6 lg:grid-cols-2 lg:items-start min-[1440px]:grid-cols-[608px_609px] min-[1440px]:justify-between">
